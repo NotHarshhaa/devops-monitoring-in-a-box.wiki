@@ -1,5 +1,3 @@
-# 🚀 Setup Guide - DevOps Monitoring in a Box
-
 ## 📋 Prerequisites
 
 Before you begin, ensure you have the following installed on your system:
